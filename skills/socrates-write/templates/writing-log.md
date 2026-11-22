@@ -8,6 +8,46 @@
 
 {{part id and paragraph, in one line; replaced at every session}}
 
+## In progress
+
+{{Replaced at every checkpoint; reduced to "Nothing in progress." when the
+paragraph is accepted. Everything attributed to the writer is in the writer's
+words. Nothing from Socrates's map goes here.}}
+
+**Paragraph:** {{part id, paragraph n}} · **Phase:** {{Think / Write / Test, round n}} · **Updated:** {{YYYY-MM-DD HH:MM}}
+
+**The part's job, as the writer put it:** {{their words}}
+
+| | What the writer has said |
+|---|---|
+| Claim | {{their words, or "not yet said"}} |
+| Support | {{their words with source and page, or "not yet said"}} |
+| Placement | {{their words, or "not yet said"}} |
+| Objection | {{their words, or "not yet said"}} |
+
+**Material in play**
+
+| Quotation, as the writer gave it | Source, page | Checked? | Correction |
+|---|---|---|---|
+| {{"..."}} | {{Key, p. N}} | {{yes / not yet}} | {{"source has X where the writer had Y", or none}} |
+
+**Discovered and decided since the last acceptance:** {{decisions answered,
+plan changes, changes of mind, mechanical items awaiting "fix" or "leave"; or
+"nothing yet"}}
+
+**Draft, not yet accepted** (the writer's, verbatim):
+
+> {{the current draft, or "none yet"}}
+
+**The question on the table**
+
+{{One sentence placing it: the statement of the writer's it follows from, or
+the sentence of the draft it concerns. Never which test it belongs to.}}
+
+> {{the last question, verbatim}}
+
+**The writer's answer so far:** {{verbatim, or "none"}}
+
 ## Accepted paragraphs
 
 | Part | Paragraph | Claim, in the writer's words | Accepted | Rounds |

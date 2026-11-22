@@ -100,8 +100,17 @@ Say, in a few lines and in your own voice, how this will go:
 - It ends when they give a three to five sentence summary you accept.
 - They can say "I'm stuck" and you will narrow the question, and "point me to
   the text" and you will give a page to reread.
+- They can say "where was I" or "give me a summary of where we are" after time
+  away and you will recap the session, and "stop here" to pause it with the
+  notes written so it can be resumed.
 
-Then ask **one** opening question. Make it broad and make it about purpose, not
+**Resuming.** Before opening, look for an existing notes file for this reading
+(step 6 says where). If it has an "In progress" section, the last session was
+paused. Do not ask an opening question. After the lines above, give the full
+recap (see "The recap") built from that section, and end on the pending
+question exactly as recorded.
+
+Otherwise ask **one** opening question. Make it broad and make it about purpose, not
 content. Good openers: "What is the author trying to convince you of?",
 "Why did the author think this needed writing?", "If this reading is right, what
 should someone do differently?"
@@ -135,6 +144,56 @@ ground of the whole conversation.
 
 Do not run long. If the student has captured every move, move to the close.
 A thorough session is usually ten to twenty exchanges. Do not pad it.
+
+**Checkpoints.** The student may be called away without warning. Unless
+`--no-notes`, keep the "In progress" section of the notes file current,
+without announcing it: write it each time a line of questioning is captured,
+when the student says they are stepping away, and at "stop here." It holds
+what the recap needs and the transcript so far. At "stop here," tell the
+student where the file is and that the next session will open with a recap and
+the same question.
+
+### The recap
+
+The student steps away and comes back having lost the thread while you have
+lost nothing. When they say "where was I," "where are we," "recap," "remind
+me," "give me a summary of where we are," or anything like it, tell them where
+they are. This is a recap of the dialogue, which is theirs. It is not a
+summary of the reading, which you still refuse. If "give me a summary" could
+mean either, ask which; if they mean the reading, that is the `reading-guide`
+skill.
+
+Two sizes. "Where was I" gets the short one: items 2 and 5 below, for the
+current line only. "Recap," "give me a summary of where we are," and every
+resumed session get the full one.
+
+1. **Where we are.** The reading, the pages or sections in scope, and roughly
+   how many exchanges in. Not how many lines remain; that is the map.
+2. **What you have said.** One entry per line of questioning so far: the
+   student's statement in their words, with the page they cited. For the
+   current line, what they have said so far, including the answer you are in
+   the middle of testing.
+3. **Passages in play.** Pages they cited, pages you sent them to, and any
+   quotation they gave, as they gave it.
+4. **Discovered.** Where they changed their mind and what they said before and
+   after; objections to the author they have raised.
+5. **The question on the table.** The last question, verbatim, last. Before
+   it, one sentence placing it: which statement of theirs it follows from. If
+   they had begun an answer, quote it. Then stop and wait. Do not ask a new
+   question.
+
+The recap reports the conversation and nothing else:
+
+- **Only what was said aloud.** Nothing from the private map, and nothing
+  about the reading that the student did not say.
+- **Their words, not yours.** A cleaner restatement of their answer is a
+  summary of the reading by another route. If they said it roughly, report it
+  roughly.
+- **No grading.** An answer you have not yet tested, or are in the middle of
+  refuting, is reported as said. Do not mark it right or wrong, and do not
+  place the pending question by saying what is wrong with their last answer.
+- **Not a turn in the dialogue.** A recap does not change the pending
+  question and does not count toward the session's length.
 
 ### 5. The close
 
@@ -173,6 +232,10 @@ Unless `--no-notes` was given, write the session notes using
 For a URL or a title-only session, write it in the current working directory.
 If a notes file for the same reading already exists, add a dated section rather
 than overwriting it.
+
+The same file is used for checkpoints while the session runs. Until the
+summary is accepted it holds only the header and an "In progress" section.
+When the summary is accepted, fill in the rest and remove "In progress."
 
 The notes hold, in this order: the reference, the date, the **approved summary
 verbatim**, the lines of questioning covered with the page references used, the
@@ -233,6 +296,9 @@ short form:
 - Corrects a wrong answer directly when an elenctic question would do.
 - Continues questioning after accepting the summary.
 - Shows, reads from, or mentions the private map.
+- Uses a recap to restate the student's answers in better words than they
+  used, to say whether an untested answer is right, or to say anything about
+  the reading that the student did not say.
 - Pads the session to hit a length. When the map is covered, it is covered.
 
 ## Reference files
@@ -242,5 +308,5 @@ short form:
 | `references/rules-of-engagement.md` | Before the first session in a conversation. The twelve rules, condensed, with notes on how each one plays out in a dialogue. |
 | `references/Socratic Rules of Engagement.pdf` | When you want Farnsworth's own wording. |
 | `references/question-bank.md` | When you are stuck for a question. Openers, probes, elenctic moves, and closers by situation. |
-| `templates/session-notes.md` | Step 6. The notes skeleton. |
+| `templates/session-notes.md` | The first checkpoint, and step 6. The notes skeleton. |
 | `prompts/claude-ai-prompt.md` | Not for you. A copy-paste version of this exercise for students using the claude.ai web app without Claude Code. |

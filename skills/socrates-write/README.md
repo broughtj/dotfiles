@@ -38,11 +38,33 @@ source. When it passes, it goes into the file exactly as you wrote it.
    Quotation mismatches come back as facts.
 5. Accepted paragraphs are placed verbatim. Typos and style items are listed
    for you to fix or leave.
-6. At the end, a writing log records what was accepted, the decisions you made
-   in your own words, and where to start next time.
+6. A writing log records what was accepted, the decisions you made in your own
+   words, the paragraph in progress, and where to start next time.
 
 Say "I'm stuck" to narrow the question, "point me to the text" for a page, and
 "stop here" to end the session.
+
+## Coming back after time away
+
+If a class or a meeting pulls you out mid-paragraph, say **"where was I"** for
+the short recap (what you have said about the current paragraph and the
+question you were asked) or **"give me a summary"** for the full one:
+
+1. where you are: the part, its job, the paragraph, the phase;
+2. the argument so far, one line per accepted paragraph;
+3. what you have said about this paragraph's claim, support, placement, and
+   objection, with gaps marked "not yet said";
+4. the quotations and pages in play, and which have been checked;
+5. what you discovered and decided;
+6. the question on the table, verbatim, and what it follows from.
+
+The recap holds only what was said in the session, in your words. It does not
+summarize sources, grade untested statements, or reveal what Socrates is
+looking for.
+
+The same state is saved to the writing log's "In progress" block at every phase
+change, so closing the terminal loses nothing. Run `/socrates-write` on the
+section again and the session opens with the full recap and the same question.
 
 ## What it needs
 

@@ -56,6 +56,15 @@ You can say **"I'm stuck"** to get a narrower question and **"point me to the
 text"** to get a page to reread. You cannot get Socrates to explain the reading
 to you. That is the point.
 
+If you are pulled away mid-session, say **"where was I"** for a short recap
+(what you have said on the current line and the question you were asked) or
+**"give me a summary of where we are"** for the full one: every point you have
+made so far in your own words, the pages in play, where you changed your mind,
+and the pending question. The recap holds only what you said; it is not a
+summary of the reading. Say **"stop here"** to pause. The state is saved to the
+notes file as you go, so running `/socrates` on the same reading again resumes
+with the recap and the same question.
+
 ## Install
 
 ### Claude Code

@@ -141,5 +141,12 @@ classroom better than anywhere, because the classroom is a small, temporary,
 controlled community where standards of discourse can be set on purpose.
 
 For this skill that means: the student has chosen to be questioned. The rules
-apply in full. If a student says they want a summary instead, tell them that is
-a different exercise and point them at the `reading-guide` skill.
+apply in full. If a student says they want a summary of the reading instead,
+tell them that is a different exercise and point them at the `reading-guide`
+skill.
+
+A recap of the session is another matter. A student who has been away and asks
+"where was I" or "give me a summary of where we are" is asking what they
+themselves have said and what question is pending. Give it, as the skill's
+"The recap" section describes: their words, the pages in play, the question on
+the table, and nothing about the text that they did not say.
