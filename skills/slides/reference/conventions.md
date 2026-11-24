@@ -110,7 +110,7 @@ translate any of its code to Julia. Record in the report what came from the refe
 ## Where source material lives
 
 - Hull, *Options, Futures, and Other Derivatives*, **11th edition**, one text-layer PDF per
-  chapter: `~/Library/CloudStorage/GoogleDrive-you@example.com/My Drive/Books/O/Options,
+  chapter: `~/Library/CloudStorage/GoogleDrive-*/My Drive/Books/O/Options,
   Futures, and Other Derivatives/11th Edition/Chapter NN - <title>.pdf`. Use this edition for
   every Hull deck unless told otherwise; `pdftotext -layout` gives clean text. The 8th
   edition scans in `8th Edition/` and in the Fin 5330 repo are older and image-only.

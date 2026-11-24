@@ -1,6 +1,5 @@
 #+title: TJB's Literate Emacs Configuration
 #+author: Tyler J. Brough 
-#+email: you@example.com
 #+language: en
 #+options: ':t toc:nil num:t author:t email:t
 #+startup: content indent
