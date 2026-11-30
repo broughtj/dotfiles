@@ -1,0 +1,60 @@
+# Letter on institutional letterhead. Scaffolded by the /letter skill
+# (~/.claude/skills/letter).
+#
+#   letter.tex       the letter (XeLaTeX, Times New Roman)
+#   letterhead.pdf   page 1 is the first-page letterhead, page 2 the continuation pages
+#   letter.pdf       the output
+#
+# `just` builds. `just check` reports the page count and any unresolved TODOs.
+# `just draft` copies the PDF to the folder above under the circulation name in `title`.
+
+stem  := "letter"
+title := "@@TITLE@@"
+
+# Build the PDF (default)
+build:
+    @xelatex -interaction=nonstopmode -halt-on-error {{stem}}.tex > /dev/null || (tail -n 30 {{stem}}.log; exit 1)
+    @echo "built {{stem}}.pdf"
+
+# Build, then report the page count and every unresolved TODO
+check: build
+    @echo "pages: $(pdfinfo {{stem}}.pdf | awk '/^Pages/ {print $2}')"
+    @echo "unresolved TODOs: $(pdftotext {{stem}}.pdf - | grep -c '\[TODO:' || true)"
+    @grep -n '\\todo{' {{stem}}.tex || true
+
+# List unresolved TODOs in the source with line numbers (no build)
+todos:
+    @grep -n '\\todo{' {{stem}}.tex || echo "none"
+
+# Rasterize every page to build/page-N.png for a close look at page breaks
+pages: build
+    @mkdir -p build
+    @rm -f build/page-*.png
+    @pdftoppm -png -r 60 {{stem}}.pdf build/page
+    @ls build/page-*.png
+
+# Open the PDF
+open: build
+    open {{stem}}.pdf
+
+# Copy the PDF to the folder above as "<title> - Draft.pdf"; refuses while TODOs remain
+draft: build
+    @n=$(pdftotext {{stem}}.pdf - | grep -c '\[TODO:' || true); if [ "$n" != "0" ]; then echo "refusing: $n unresolved TODOs (run: just todos)"; exit 1; fi
+    @cp {{stem}}.pdf "../{{title}} - Draft.pdf"
+    @echo "wrote ../{{title}} - Draft.pdf"
+
+# Remove auxiliary files and page images (the PDF is kept)
+clean:
+    rm -f {{stem}}.aux {{stem}}.log {{stem}}.out {{stem}}.synctex.gz
+    rm -rf build
+
+# Remove everything generated, including the PDF
+distclean: clean
+    rm -f {{stem}}.pdf
+
+# Clean and build again
+rebuild: distclean build
+
+# Show available recipes
+help:
+    @just --list

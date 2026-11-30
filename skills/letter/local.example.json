@@ -1,0 +1,15 @@
+{
+  "signer_block": [
+    "Dr. First Last",
+    "Title",
+    "Department",
+    "School or College",
+    "University"
+  ],
+  "recipients": {
+    "department_head": {
+      "to": ["Dr. First Last, Department Head", "Department", "School or College"],
+      "salutation": "Dear Dr. Last,"
+    }
+  }
+}

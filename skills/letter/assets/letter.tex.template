@@ -1,0 +1,60 @@
+% @@DESCRIPTION@@
+% Build with: just   (XeLaTeX; letterhead.pdf must sit beside this file)
+% Scaffolded by the /letter skill (~/.claude/skills/letter) on @@TODAY@@.
+% Source material: @@SOURCE@@
+% Unresolved placeholders use the todo macro and print in red. `just check` counts them
+% and `just draft` refuses to make a circulation copy while any remain.
+\documentclass[12pt]{letter}
+\usepackage[top=2.5in, bottom=1.25in, left=1in, right=1in]{geometry}
+
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage{graphicx}
+\usepackage{eso-pic}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\setlist[itemize]{leftmargin=*, itemsep=0.35em, topsep=0.35em}
+
+% Suppress page numbers
+\pagestyle{empty}
+\frenchspacing
+\emergencystretch=1.5em
+
+% Letterhead background: page 1 of letterhead.pdf on the first page, page 2 thereafter
+\AddToShipoutPictureBG{%
+  \ifnum\value{page}=1
+    \AtPageLowerLeft{\includegraphics[page=1,width=\paperwidth,height=\paperheight]{letterhead.pdf}}%
+  \else
+    \AtPageLowerLeft{\includegraphics[page=2,width=\paperwidth,height=\paperheight]{letterhead.pdf}}%
+  \fi
+}
+
+% Section heading inside the letter body
+\newcommand{\lsection}[1]{\par\vspace{0.9em}\noindent\textbf{#1}\par\vspace{0.4em}}
+
+% Unresolved placeholder: prints in red so it cannot slip into the circulated letter
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+
+% Signature line: name on the left, date line on the right
+\newcommand{\sigline}[1]{%
+  \par\vspace{2.2em}\noindent
+  \begin{tabular*}{\textwidth}{@{}p{3.9in}@{\extracolsep{\fill}}p{2.0in}@{}}
+    \rule{3.7in}{0.4pt} & \rule{1.9in}{0.4pt} \\
+    #1 & Date
+  \end{tabular*}\par}
+
+\date{@@DATE@@}
+
+\begin{document}
+
+\begin{letter}{@@ADDRESS@@}
+
+\opening{@@SALUTATION@@}
+@@RE_BLOCK@@
+@@BODY@@
+
+@@SIGNATURE_BLOCK@@
+
+\end{letter}
+
+\end{document}
