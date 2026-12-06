@@ -1,0 +1,215 @@
+---
+# Teaching notes written by the /komensky skill (~/.claude/skills/komensky).
+# Source: {{SOURCE_NOTE}}
+# Level: {{LEVEL}}. ONE SOURCE, TWO OUTPUTS: HTML (self-contained) and a Typst PDF.
+# Julia cells run on the {{KERNEL}} Jupyter kernel when the file is rendered, and every
+# computed number quoted in the prose is an inline `{julia}` expression, so prose and code
+# cannot disagree. No code in these notes? Delete the `jupyter:` and `execute:` keys.
+title: "{{TITLE}}"
+subtitle: "Teaching notes on {{SOURCE_SHORT}} ({{LEVEL}} level)"
+author: "{{AUTHOR}}"
+institute: "{{INSTITUTE}}"
+date: "{{YYYY-MM-DD}}"
+date-format: "MMMM D, YYYY"
+format:
+  html:
+    output-file: {{STEM}}.html
+    toc: true
+    toc-depth: 1
+    number-sections: true
+    embed-resources: true
+    code-overflow: wrap
+    fig-align: center
+  typst:
+    output-file: {{STEM}}.pdf
+    toc: true
+    toc-depth: 1
+    number-sections: true
+    papersize: us-letter
+    margin:
+      x: 1in
+      y: 1in
+jupyter: {{KERNEL}}
+execute:
+  echo: true
+  warning: false
+---
+
+<!-- Delete every HTML comment and every {{placeholder}} before rendering.
+     Delete the `institute:` line when there is no course. -->
+
+# Where we are going {.unnumbered #sec-aims}
+
+**The source.** {{Full citation, and the pages or sections these notes cover.}}
+
+**Who these notes are for.** {{One sentence naming the reader: what they have
+studied and what they have not. This is the level, stated as a person.}}
+
+**After these notes you can:**
+
+1.  {{An ability, with a verb that fits the level: say, compute, derive, prove.}}
+2.  {{...three to six in all.}}
+
+**Why it matters.** {{Two or three sentences. What this material is used for,
+by whom, and what goes wrong without it.}}
+
+| Lesson | The one idea | In the source |
+|---|-----|---|
+| [1. {{Title}}](#sec-lesson-1) | {{The idea in a clause.}} | {{§0.0, pp. 00 to 00}} |
+
+: The lessons, in the order they are taught {#tbl-map}
+
+<!-- If the order differs from the source's, say so here in one sentence and
+     say why. -->
+
+# What you need first {.unnumbered #sec-prerequisites}
+
+<!-- Introductory: teach each prerequisite briefly, with a small example.
+     Intermediate: name each one and refresh it in a line.
+     Advanced: a list of what is assumed. -->
+
+# The whole in brief {.unnumbered #sec-whole}
+
+<!-- The entire content of these notes in one paragraph a reader at this level
+     can follow, before any detail. Then one sentence on how the lessons hang
+     together: which builds on which. -->
+
+# {{Lesson title: the idea, stated}} {#sec-lesson-1}
+
+*{{Source §0.0, pp. 00 to 00.}}*
+
+**The question.** {{What this lesson answers and what the answer is used for.
+One or two sentences.}}
+
+## A case first
+
+<!-- The concrete instance, before any definition. Introductory: a full small
+     numerical case. Intermediate: a motivating problem. Advanced: the question
+     in a paragraph. -->
+
+## The idea
+
+::: {#def-{{slug}}}
+## {{Name}}
+{{The definition in words. Two or three lines at most.}}
+:::
+
+{{Then in symbols, one new symbol at a time, each one said in words.}}
+
+$$
+{{formula}}
+$$ {#eq-{{slug}}}
+
+## Why it is true
+
+<!-- Introductory: why it is plausible, plus a numerical check. Say that the
+     proof is left out and where it is. Intermediate: the derivation.
+     Advanced: the proof, and what each assumption is doing in it. -->
+
+## Worked example: {{what is computed}}
+
+<!-- A heading and ordinary prose, never an #exm- block (Typst italicizes it).
+     Every step shown at the level's grain. End on the answer and a sentence
+     saying what it means. -->
+
+## See it
+
+<!-- Only if a cell passes the test in references/julia-for-teaching.md.
+     Otherwise delete this subsection. -->
+
+{{What the cell does and what to watch for.}}
+
+```{julia}
+#| label: fig-{{slug}}
+#| fig-cap: "{{What to see, as a statement.}}"
+{{code}}
+```
+
+{{What came out and what it means for the idea. Quote computed numbers inline:
+`{julia} round(value, digits = 2)`.}}
+
+::: {.callout-tip title="Try it"}
+{{Change one named number in the cell above and rerun. Say what to look for.}}
+:::
+
+::: {.callout-warning title="A common mistake"}
+{{The error a learner at this level makes here, and the correction. Delete the
+callout if there is no real one.}}
+:::
+
+::: {.callout-note title="Check yourself"}
+1.  {{A question answerable from this lesson alone.}}
+2.  {{...two or three.}}
+
+Answers are in [the last section](#sec-answers).
+:::
+
+::: {.callout-important title="In one sentence"}
+{{The lesson's takeaway.}}
+:::
+
+<!-- Repeat the lesson block, same headings in the same order, five to nine
+     times. The first lesson that uses code opens with one setup cell holding
+     every `using` line and `Random.seed!(1)`, with a sentence on what each
+     package is for and what the seed does. (No fenced cell is shown here on
+     purpose: Quarto executes a cell even inside an HTML comment.) -->
+
+# Putting it together {#sec-together}
+
+<!-- One larger worked problem that needs every lesson. Refer back to each
+     lesson as it is used (@sec-lesson-1). No new ideas here. -->
+
+# What to remember {.unnumbered #sec-remember}
+
+| Idea | In words | In symbols | Lesson |
+|---|-----|---|---|
+| **{{name}}** | {{...}} | {{$...$}} | [1](#sec-lesson-1) |
+
+: The ideas of these notes {#tbl-ideas}
+
+| Symbol | Meaning | First used |
+|---|---|---|
+| {{$x$}} | {{...}} | [1](#sec-lesson-1) |
+
+: Notation, as the source uses it {#tbl-notation}
+
+# Exercises {.unnumbered #sec-exercises}
+
+<!-- Easy to hard. Say which lesson each one practices. -->
+
+::: {#exr-{{slug}}}
+{{Statement. Short; no code cell inside the block.}}
+:::
+
+# Answers {.unnumbered #sec-answers}
+
+## Check yourself {.unnumbered}
+
+**Lesson 1.** (1) {{...}} (2) {{...}}
+
+## Exercises {.unnumbered}
+
+**@exr-{{slug}}.** {{Solution at the depth the level calls for.}}
+
+# Beyond these notes {.unnumbered #sec-beyond}
+
+**Left out, and where to find it.**
+
+| Topic | In the source | Why it is not here |
+|---|---|---|
+| {{...}} | {{§0.0, p. 00}} | {{Not needed for the spine at this level.}} |
+
+: What these notes do not cover {#tbl-omitted}
+
+**Added.** {{What these notes contain that the source does not: prerequisites,
+extra examples, simulations.}}
+
+**Next.** {{What to read or do after this.}}
+
+<!-- Only when a computation and the source disagreed:
+
+# A note on the source {.unnumbered #sec-source-note}
+
+| Location | The source prints | The computation gives |
+|---|---|---|
+-->
